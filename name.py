@@ -7,3 +7,4 @@ CI = P * ((1 + R / 100) ** T) - P
 
 print("Simple Interest: ₹", SI)
 print("Compound Interest: ₹", round(CI, 2))
+print("hlo")
